@@ -1,4 +1,7 @@
 (LAS IMAGENES SE ENCUENTRAN ANCLADAS EN EL APARTADO DE ARCHIVOS, CON SU NNOMBRE CORRESPONDIENTE)
+
+
+
 EL SINTETIZADOR
 El sintetizador es un instrumento musical capaz de generar sonidos por procedimientos electrónicos, a diferencia de los instrumentos clásicos de cuerda, de viento, de percusión…
 
