@@ -16,7 +16,7 @@ BREVE RESEÑA HISTÓRICA SOBRE EL SINTETIZADOR
 Los primeros sintetizadores aparecieron con el nacimiento de la electrónica (electrónica de tubo de vacío) a principios del siglo XX.
 Gracias a los avances tecnológicos de los últimos años se puede realizar una conexión modular electrónica o conexión programable.
 
-                   Primer Sintetizador                          Sintetizador actual (VOCODER)
+                   Primer Sintetizador (FOTO)                         Sintetizador actual (VOCODER) (FOTO) 
 
 En resumen, la historia de los sintetizadores es una combinación de intuiciones e invenciones desarrolladas por las mejores mentes a lo largo del tiempo, y ha tenido un impacto duradero en la música moderna.
  
@@ -29,7 +29,7 @@ En resumen, la historia de los sintetizadores es una combinación de intuiciones
 
 
 
-ELEMENTOS BÁSICOS DEL SINTETIZADOR (CONTROLADO POR TENSIÓN, VCO, TECLADO, LFO)
+ELEMENTOS BÁSICOS DEL SINTETIZADOR (CONTROLADO POR TENSIÓN, VCO, TECLADO, LFO) (FOTO) 
 
 
 El control por tensión en sintetizadores va más allá de la frecuencia de los osciladores. Muchos circuitos se diseñan para ser controlados por tensiones, ya sea para gobernar elementos como los VCO o para modular la señal de audio.
@@ -43,7 +43,7 @@ El control por tensión se realiza a través de una variedad de sistemas, siendo
 
 
 
-FUNDAMENTOS (diagrama de bloques)
+FUNDAMENTOS (diagrama de bloques) (FOTO) 
 
 
 
@@ -68,9 +68,7 @@ FUNDAMENTOS (diagrama de bloques)
 
 
 
-
-ESQUEMA DE ELEMENTOS CONECTADOS
-
+ESQUEMA DE ELEMENTOS CONECTADOS (FOTO) 
 
 
 
@@ -86,7 +84,8 @@ ESQUEMA DE ELEMENTOS CONECTADOS
 
 
 
--Fuente de Alimentación.
+
+-Fuente de Alimentación. (FOTO) 
 
  
 
@@ -102,7 +101,7 @@ ESQUEMA DE ELEMENTOS CONECTADOS
 El esquema de esta imagen consta de una fuente de alimentación, alimentada de la línea externa, de esta fuente de alimentación obtenemos +15v, -15v y GND. 
 Con un CHIP regulador de tensión 7805, se consigue regular la tensión a 5v para alimentar  los dos TEENSYs.
 
--Preamplificador.
+-Preamplificador.(FOTO) 
 
 
 
@@ -142,7 +141,7 @@ Este es el módulo de amplificación. Es la parte encargada de nivelar la tensi�
 
 
 
--Filtro de paso bajo.
+-Filtro de paso bajo. (FOTO) 
 
 
 
@@ -171,7 +170,7 @@ En esta parte del esquema se obtiene la salida del preamplificador. Esta parte s
 
 
 
--Teensy 2
+-Teensy 2 (FOTO) 
 
 
 
@@ -217,46 +216,46 @@ El módulo recibe la salida del filtro de paso bajo y se encarga de enviar las f
 
 
 
--TEENSY 1
+-TEENSY 1(FOTO) 
 
 
 
 
 El TEENSY 1 recibe señal vía serie proveniente del TEENSY 2 por los puertos RX7 y TX7. Este TEENSY es el encargado de controlar los osciladores y botones con una tensión de 3.3v. Este microcontrolador puede ser reprogramado para darle distintas funciones a los osciladores. Este módulo es alimentado con la fuente de alimentación de 5V.
-PLANOS DE CONSTRUCCIÓN. (ILLUSTRATOR)
+PLANOS DE CONSTRUCCIÓN. (ILLUSTRATOR) (FOTO) 
 
-Conjunto de piezas de la carcasa
-
-
+Conjunto de piezas de la carcasa(FOTO) 
 
 
-Plano trasero
 
 
+Plano trasero (FOTO) 
 
 
 
 
 
-Plano frontal
+
+
+Plano frontal (FOTO) 
 
 
 
-Lateral Izquierdo
-
-
-
-
-Lateral Derecho
+Lateral Izquierdo (FOTO) 
 
 
 
 
-Tapa Superior
+Lateral Derecho (FOTO) 
 
 
 
-Tapa Inferior
+
+Tapa Superior (FOTO) 
+
+
+
+Tapa Inferior (FOTO) 
 
 
 
